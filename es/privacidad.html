@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="apple-itunes-app" content="app-id=6762083340">
 <title>Política de privacidad | Bercea</title>
-<meta name="description" content="Política de privacidad de Bercea: datos en tu teléfono por defecto, uso compartido opcional con el otro progenitor mediante Firebase (Google, Europa), conexión anónima, sin rastreadores.">
+<meta name="description" content="Política de privacidad de Bercea: datos en tu teléfono por defecto, uso compartido con el otro progenitor o copia de seguridad en línea opcionales mediante Firebase (Google, Europa), conexión anónima, sin rastreadores.">
 <meta name="theme-color" content="#0f1329">
 <link rel="icon" href="/assets/icons/logo.svg">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -158,16 +158,16 @@
       <a href="/it/privacy" hreflang="it" lang="it">Italiano</a>
     </div>
     <h1>Política de privacidad</h1>
-    <p class="meta">Última actualización: 28 de octubre de 2026 · Bercea 1.10</p>
+    <p class="meta">Última actualización: 11 de noviembre de 2026 · Bercea 1.10</p>
 
     <div class="summary">
-      <strong>En resumen:</strong> por defecto, todo lo que introduces se queda en tu teléfono. Si decides compartir el seguimiento con el otro progenitor, los datos del bebé compartido se copian en Firebase Realtime Database, un servicio de Google alojado en Europa, en una dirección aleatoria y con una conexión anónima. Sin cuenta, sin publicidad, sin rastreadores.
+      <strong>En resumen:</strong> por defecto, todo lo que introduces se queda en tu teléfono. Si decides compartir el seguimiento con el otro progenitor, o guardar una copia de seguridad en línea, los datos del bebé se copian en Firebase Realtime Database, un servicio de Google alojado en Europa, en una dirección aleatoria y con una conexión anónima. Sin cuenta, sin publicidad, sin rastreadores.
     </div>
 
     <section>
       <h2>1. ¿Quiénes somos?</h2>
       <p>
-        Bercea es una aplicación móvil de seguimiento del sueño del bebé, publicada por Julien Duval (empresario individual, Francia). La aplicación está disponible en iOS (App Store) y Android (Google Play). Para los datos que decidas compartir (sección 3), el responsable del tratamiento es Julien Duval, al que puedes escribir a <a href="mailto:contact@bercea.fr">contact@bercea.fr</a>.
+        Bercea es una aplicación móvil de seguimiento del sueño del bebé, publicada por Julien Duval (empresario individual, Francia). La aplicación está disponible en iOS (App Store) y Android (Google Play). Para los datos que decidas compartir o guardar en línea (sección 3), el responsable del tratamiento es Julien Duval, al que puedes escribir a <a href="mailto:contact@bercea.fr">contact@bercea.fr</a>.
       </p>
     </section>
 
@@ -177,35 +177,35 @@
         Por defecto, todo lo que introduces (nombre y fecha de nacimiento del bebé, sueño, tomas, pañales, notas, cartilla de salud, rutina para dormir, bienestar parental) se guarda <strong>solo en tu teléfono</strong>, en el almacenamiento de la aplicación. Al desinstalar la aplicación, estos datos se borran. Bercea no recibe estos datos y no tiene acceso a ellos.
       </p>
       <p>
-        Solo salen de tu teléfono si activas el uso compartido con el otro progenitor (sección 3) o si envías tú mismo el informe en PDF para el pediatra, que se crea en tu teléfono.
+        Solo salen de tu teléfono si activas el uso compartido con el otro progenitor o la copia de seguridad en línea (sección 3) o si envías tú mismo el informe en PDF para el pediatra, que se crea en tu teléfono.
       </p>
     </section>
 
     <section>
-      <h2>3. Uso compartido opcional con el otro progenitor (Firebase)</h2>
+      <h2>3. Uso compartido con el otro progenitor y copia de seguridad en línea (opcionales, Firebase)</h2>
       <p>
-        Dos progenitores pueden seguir al mismo bebé en tiempo real en dos teléfonos. Este uso compartido utiliza <strong>Google Firebase Realtime Database</strong>, alojado en Europa (región <code>europe-west1</code>, Bélgica).
+        Dos progenitores pueden seguir al mismo bebé en tiempo real en dos teléfonos. Un progenitor solo también puede guardar una copia de seguridad en línea de su historial, para recuperarlo en otro teléfono. El uso compartido y la copia de seguridad utilizan <strong>Google Firebase Realtime Database</strong>, alojado en Europa (región <code>europe-west1</code>, Bélgica).
       </p>
       <h3>Cómo funciona</h3>
       <ul>
-        <li>Un progenitor activa el uso compartido en la app (Ajustes → Coprogenitor → «Compartir mi bebé»). Los datos del bebé se copian entonces en un espacio compartido guardado en una <strong>dirección aleatoria de 26 caracteres</strong>, imposible de adivinar.</li>
-        <li>El otro progenitor se une a ese espacio con una <strong>invitación de 8 cifras, válida 15 minutos</strong> y de un solo uso. Después, los dos teléfonos se sincronizan en tiempo real.</li>
+        <li>Un progenitor activa el uso compartido en la app (Ajustes → Compartir y copia de seguridad → «Compartir mi bebé») o solo la copia de seguridad («Guardar una copia sin compartir»). Los datos del bebé se copian entonces en un espacio compartido guardado en una <strong>dirección aleatoria de 26 caracteres</strong>, imposible de adivinar.</li>
+        <li>Para compartir, el otro progenitor se une a ese espacio con una <strong>invitación de 8 cifras, válida 15 minutos</strong> y de un solo uso. Después, los dos teléfonos se sincronizan en tiempo real.</li>
         <li>La conexión se realiza mediante Firebase Authentication en modo <strong>anónimo</strong>: sin nombre, sin correo electrónico, sin contraseña. Se crea un identificador técnico aleatorio para cada teléfono.</li>
         <li><strong>Firebase App Check</strong> comprueba, mediante Apple App Attest o Google Play Integrity, que las solicitudes proceden realmente de la aplicación. Bercea no conserva ningún dato adicional en ese proceso.</li>
-        <li>Un <strong>código de recuperación</strong>, que aparece en los ajustes, permite recuperar el espacio compartido después de reinstalar la app. Dáselo solo al otro progenitor.</li>
+        <li>Un <strong>código de recuperación</strong>, que aparece al activarlo y después en los ajustes, permite recuperar el espacio compartido después de reinstalar la app o en un teléfono nuevo. Dáselo solo al otro progenitor.</li>
       </ul>
-      <h3>Datos compartidos mientras el uso compartido está activo</h3>
+      <h3>Datos enviados mientras el uso compartido o la copia de seguridad están activos</h3>
       <ul>
         <li>Nombre del bebé, fecha de nacimiento, sexo, indicación «prematuro»</li>
         <li>Diario: sueño, tomas, pañales, notas, cartilla de salud (vacunas, crecimiento, alimentación complementaria, extracción de leche)</li>
         <li>Rutina para dormir, y el sueño en curso si lo hay</li>
       </ul>
       <p>
-        Tu bienestar, tus respuestas a la evaluación del sueño, tus otros bebés y tus ajustes se quedan solo en tu teléfono y nunca se comparten.
+        Tu bienestar, tus respuestas a la evaluación del sueño, tus otros bebés y tus ajustes se quedan solo en tu teléfono: nunca se comparten ni se guardan en línea.
       </p>
       <h3>Base jurídica</h3>
       <p>
-        El uso compartido se basa en tu consentimiento, que das al activarlo. Como el diario contiene datos de salud de tu hijo (sueño, alimentación, vacunas, crecimiento), este consentimiento debe ser explícito en el sentido del artículo 9 del RGPD. Puedes retirarlo en cualquier momento dejando de compartir. Para que se borre lo que ya se ha compartido, escríbenos (sección 10).
+        El uso compartido y la copia de seguridad se basan en tu consentimiento, que das al activarlos. Como el diario contiene datos de salud de tu hijo (sueño, alimentación, vacunas, crecimiento), este consentimiento debe ser explícito en el sentido del artículo 9 del RGPD. Puedes retirarlo en cualquier momento desconectándote. Para que se borre lo que ya se ha compartido, escríbenos (sección 10).
       </p>
       <h3>Seguridad</h3>
       <ul>
@@ -213,22 +213,22 @@
         <li>Las reglas de la base de datos solo permiten leer un espacio compartido a quien conoce su dirección</li>
         <li>Ningún nombre de progenitor ni correo electrónico está asociado a los datos</li>
       </ul>
-      <h3>Dejar de compartir y borrar</h3>
+      <h3>Dejar de compartir o de guardar la copia, y borrar</h3>
       <p>
-        Puedes dejar de compartir en cualquier momento (Ajustes → Coprogenitor → «Desconectar»). El botón «Eliminar mis datos y mi cuenta», en los ajustes, borra todos los datos de este teléfono y lo desconecta del uso compartido. Los datos ya compartidos siguen accesibles para el otro progenitor.
+        Puedes dejar de compartir o de guardar la copia en cualquier momento (Ajustes → Compartir y copia de seguridad → «Desconectar»). El botón «Eliminar mis datos y mi cuenta», en los ajustes, borra todos los datos de este teléfono y lo desconecta del espacio compartido. Los datos ya enviados se quedan en ese espacio, accesibles para el otro progenitor si se ha unido.
       </p>
       <p>
-        Para que se borre el espacio compartido (derecho de supresión del RGPD), escríbenos a la dirección de la sección 10.
+        Para que se borre el espacio compartido o la copia de seguridad (derecho de supresión del RGPD), escríbenos a la dirección de la sección 10.
       </p>
     </section>
 
     <section>
       <h2>4. Encargados del tratamiento y transferencias fuera de la Unión Europea</h2>
       <p>
-        Mientras el uso compartido está activo, Google Ireland Limited (Firebase) actúa como encargado del tratamiento en el sentido del RGPD: <a href="https://firebase.google.com/terms/data-processing-terms" target="_blank" rel="noopener">firebase.google.com/terms/data-processing-terms</a>.
+        Mientras el uso compartido o la copia de seguridad están activos, Google Ireland Limited (Firebase) actúa como encargado del tratamiento en el sentido del RGPD: <a href="https://firebase.google.com/terms/data-processing-terms" target="_blank" rel="noopener">firebase.google.com/terms/data-processing-terms</a>.
       </p>
       <ul>
-        <li>Firebase Realtime Database, que contiene los datos compartidos, está alojada en Bélgica (región <code>europe-west1</code>).</li>
+        <li>Firebase Realtime Database, que contiene los datos compartidos o guardados, está alojada en Bélgica (región <code>europe-west1</code>).</li>
         <li>Firebase Authentication, que crea el identificador anónimo de cada teléfono, funciona desde centros de datos situados en Estados Unidos: allí se tratan este identificador y la dirección IP de conexión. Firebase App Check puede realizar sus comprobaciones en cualquier centro de datos de Google. Ningún dato de tu bebé pasa por estos dos servicios.</li>
         <li>Estas transferencias están amparadas por el Marco de Privacidad de Datos UE-EE. UU., al que Google está adherido y que la Comisión Europea reconoció mediante una decisión de adecuación del 10 de julio de 2023.</li>
       </ul>
@@ -241,7 +241,7 @@
       <h2>5. Plazo de conservación</h2>
       <ul>
         <li><strong>Datos en tu teléfono</strong>: hasta que los borres o desinstales la aplicación.</li>
-        <li><strong>Espacio compartido</strong>: se conserva mientras se siga compartiendo, y se borra a petición tuya en el plazo de un mes.</li>
+        <li><strong>Espacio compartido o copia de seguridad</strong>: se conserva mientras se siga usando, y se borra a petición tuya en el plazo de un mes.</li>
         <li><strong>Invitaciones</strong>: una invitación solo contiene la dirección del espacio compartido, ningún dato sobre el bebé. Deja de poder leerse a los 15 minutos o después de usarse.</li>
         <li><strong>Identificador anónimo</strong>: se conserva hasta que se borra el espacio compartido. Google conserva la dirección IP de conexión durante unas semanas.</li>
         <li>Tras un borrado, Google elimina los datos de sus copias de seguridad en un plazo máximo de 180 días.</li>
@@ -251,14 +251,14 @@
     <section>
       <h2>6. Sin rastreadores</h2>
       <p>
-        Bercea no incluye <strong>ninguna herramienta de análisis, ninguna publicidad, ningún rastreador</strong>, ni ningún servicio externo de informes de errores. Aparte del uso compartido opcional y de las actualizaciones, la aplicación funciona sin conexión.
+        Bercea no incluye <strong>ninguna herramienta de análisis, ninguna publicidad, ningún rastreador</strong>, ni ningún servicio externo de informes de errores. Aparte del uso compartido y de la copia de seguridad opcionales, y de las actualizaciones, la aplicación funciona sin conexión.
       </p>
     </section>
 
     <section>
       <h2>7. Datos de menores y datos de salud</h2>
       <p>
-        Bercea está pensada para padres de lactantes y niños pequeños. La aplicación no recoge ningún dato directamente de los niños. La información sobre el bebé, incluidos sus datos de salud (sueño, alimentación, vacunas, reacciones a los alimentos), la introduce el progenitor y se queda en su teléfono, o se comparte con el otro progenitor si activa el uso compartido.
+        Bercea está pensada para padres de lactantes y niños pequeños. La aplicación no recoge ningún dato directamente de los niños. La información sobre el bebé, incluidos sus datos de salud (sueño, alimentación, vacunas, reacciones a los alimentos), la introduce el progenitor y se queda en su teléfono, o se envía al espacio compartido si activa el uso compartido o la copia de seguridad.
       </p>
     </section>
 
@@ -268,7 +268,7 @@
         Tienes derecho de acceso, rectificación, supresión, limitación del tratamiento y portabilidad de tus datos, así como derecho a retirar tu consentimiento en cualquier momento. Los datos de tu teléfono se consultan, se corrigen y se borran en la aplicación («Eliminar mis datos y mi cuenta»).
       </p>
       <p>
-        Para los datos de un espacio compartido, escríbenos (sección 10): respondemos en el plazo de un mes. Si consideras que no se respetan tus derechos, puedes presentar una reclamación ante la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>), la autoridad francesa de protección de datos, o ante la autoridad de protección de datos de tu país de residencia (en España, la AEPD).
+        Para los datos de un espacio compartido o de una copia de seguridad, escríbenos (sección 10): respondemos en el plazo de un mes. Si consideras que no se respetan tus derechos, puedes presentar una reclamación ante la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>), la autoridad francesa de protección de datos, o ante la autoridad de protección de datos de tu país de residencia (en España, la AEPD).
       </p>
     </section>
 

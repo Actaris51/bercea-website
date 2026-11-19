@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+# Liens techniques ajoutés par Cloudflare (protection des adresses e-mail) :
+# ce ne sont pas des pages, Google les voyait en 404.
+Disallow: /cdn-cgi/
 
 Sitemap: https://bercea.app/sitemap.xml

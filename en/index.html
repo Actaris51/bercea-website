@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0f1329">
 <link rel="icon" href="../assets/icons/logo.svg">
 <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/styles.css?v=20261211b">
+<link rel="stylesheet" href="../assets/css/styles.css?v=20261211c">
 <link rel="canonical" href="https://bercea.app/en/">
 <meta property="og:title" content="Bercea: free baby sleep tracker app">
 <meta property="og:description" content="The right time to put baby down, plus a health record and starting solids, in one free app. No account, no ads.">
@@ -128,6 +128,27 @@
           </div>
           <a href="features" class="btn btn-ghost">See features</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Présentation en vidéo : en largeur, ou en hauteur sur un téléphone -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Watch</span>
+        <h2>Bercea in 26 seconds</h2>
+        <p>A nap started with one tap, the week at a glance, a feeding logged in the dark. These are the app's real screens, with a made-up baby.</p>
+      </div>
+      <div class="film film--large">
+        <video controls playsinline preload="none" width="1600" height="900" poster="../assets/video/presentation-en.webp" aria-label="Bercea in pictures, with music and no voice: the dial estimates the next nap, a nap starts with one tap, the history shows the week, and night mode reads 3:12 on an almost black screen.">
+          <source src="../assets/video/presentation-en.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="film film--haut">
+        <video controls playsinline preload="none" width="720" height="1280" poster="../assets/video/presentation-haut-en.webp" aria-label="Bercea in pictures, with music and no voice: the dial estimates the next nap, a nap starts with one tap, the history shows the week, and night mode reads 3:12 on an almost black screen.">
+          <source src="../assets/video/presentation-haut-en.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </section>
@@ -291,8 +312,12 @@
             <li>One less mental load</li>
           </ul>
         </div>
-        <div class="showcase-visual illustration">
-          <picture><source type="image/webp" srcset="../assets/img/illustrations/coparent-640.webp 640w, ../assets/img/illustrations/coparent.webp 1280w" sizes="(max-width: 572px) calc(100vw - 32px), 540px"><img src="../assets/img/illustrations/coparent.jpg" alt="Two parents tracking their baby's sleep, each on their own phone, connected by a gentle moon" width="1280" height="801" loading="lazy" decoding="async"></picture>
+        <div class="showcase-visual">
+          <div class="film film--nuit">
+            <video controls playsinline preload="none" width="720" height="1280" poster="../assets/video/nuit-en.webp" aria-label="Animated film, with music and no voice: at 3:12 am, two parents text each other to find out when baby last ate. The bottle logged in night mode appears on the other parent's phone, who can sleep.">
+              <source src="../assets/video/nuit-en.mp4" type="video/mp4">
+            </video>
+          </div>
         </div>
       </div>
     </div>
@@ -380,6 +405,6 @@
   </div>
 </footer>
 
-<script src="../assets/js/main.js?v=20261028"></script>
+<script src="../assets/js/main.js?v=20261211c"></script>
 </body>
 </html>

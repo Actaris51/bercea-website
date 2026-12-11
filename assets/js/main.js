@@ -52,6 +52,36 @@
   if (wide.addEventListener) wide.addEventListener('change', update);
 })();
 
+// Films: a play button over the poster, and one film at a time.
+(function () {
+  const films = Array.from(document.querySelectorAll('.film video'));
+  const words = { fr: 'Lire la vidéo', en: 'Play the video', de: 'Video abspielen', es: 'Reproducir el vídeo', it: 'Riproduci il video' };
+  films.forEach((v) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'film-lire';
+    b.innerHTML = '<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17L20 12z"/></svg>'
+      + (words[document.documentElement.lang.slice(0, 2)] || words.en) + '</span>';
+    v.controls = false;
+    v.parentNode.appendChild(b);
+    b.addEventListener('click', () => {
+      const p = v.play();
+      if (p && p.catch) p.catch(() => {});
+    });
+    v.addEventListener('play', () => {
+      b.remove();
+      v.controls = true;
+      films.forEach((o) => { if (o !== v) o.pause(); });
+    });
+  });
+})();
+
+// An offer with an end date leaves the page on its own that day.
+document.querySelectorAll('[data-jusqu-au]').forEach((e) => {
+  const [y, m, d] = e.dataset.jusquAu.split('-').map(Number);
+  if (new Date() >= new Date(y, m - 1, d)) e.remove();
+});
+
 // Simple contact form handler (mailto fallback)
 (function () {
   const form = document.querySelector('form[data-contact]');

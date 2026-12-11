@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0f1329">
 <link rel="icon" href="/assets/icons/logo.svg">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/styles.css?v=20261211b">
+<link rel="stylesheet" href="/assets/css/styles.css?v=20261211c">
 <link rel="canonical" href="https://bercea.app/it/">
 <link rel="alternate" hreflang="fr" href="https://bercea.app/fr/">
 <link rel="alternate" hreflang="en" href="https://bercea.app/en/">
@@ -157,6 +157,27 @@
           </div>
           <a href="/it/funzionalita" class="btn btn-ghost">Scopri le funzionalità</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Présentation en vidéo : en largeur, ou en hauteur sur un téléphone -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">In video</span>
+        <h2>Bercea in 26 secondi</h2>
+        <p>Un pisolino avviato con un tocco, la settimana a colpo d'occhio, un pasto annotato al buio. Sono le vere schermate dell'app, con un bambino inventato.</p>
+      </div>
+      <div class="film film--large">
+        <video controls playsinline preload="none" width="1600" height="900" poster="/assets/video/presentation-it.webp" aria-label="Presentazione di Bercea, con musica e senza voce: il quadrante stima il prossimo pisolino, un pisolino si avvia con un tocco, la cronologia mostra la settimana e la modalità notte segna le 3:12 su uno schermo quasi nero.">
+          <source src="/assets/video/presentation-it.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="film film--haut">
+        <video controls playsinline preload="none" width="720" height="1280" poster="/assets/video/presentation-haut-it.webp" aria-label="Presentazione di Bercea, con musica e senza voce: il quadrante stima il prossimo pisolino, un pisolino si avvia con un tocco, la cronologia mostra la settimana e la modalità notte segna le 3:12 su uno schermo quasi nero.">
+          <source src="/assets/video/presentation-haut-it.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </section>
@@ -319,8 +340,12 @@
             <li>Un pensiero in meno</li>
           </ul>
         </div>
-        <div class="showcase-visual illustration">
-          <picture><source type="image/webp" srcset="/assets/img/illustrations/coparent-640.webp 640w, /assets/img/illustrations/coparent.webp 1280w" sizes="(max-width: 572px) calc(100vw - 32px), 540px"><img src="/assets/img/illustrations/coparent.jpg" alt="Due genitori seguono il sonno del loro bebè, ciascuno sul proprio telefono, uniti da una luna gentile" width="1280" height="801" loading="lazy" decoding="async"></picture>
+        <div class="showcase-visual">
+          <div class="film film--nuit">
+            <video controls playsinline preload="none" width="720" height="1280" poster="/assets/video/nuit-it.webp" aria-label="Film animato, con musica e senza voce: alle 3:12 due genitori si scrivono per sapere quando ha mangiato il bambino. Il biberon annotato in modalità notte appare sul telefono dell'altro genitore, che può dormire.">
+              <source src="/assets/video/nuit-it.mp4" type="video/mp4">
+            </video>
+          </div>
         </div>
       </div>
     </div>
@@ -397,6 +422,6 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js?v=20261028"></script>
+<script src="/assets/js/main.js?v=20261211c"></script>
 </body>
 </html>

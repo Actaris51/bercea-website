@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0f1329">
 <link rel="icon" href="/assets/icons/logo.svg">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/styles.css?v=20261211b">
+<link rel="stylesheet" href="/assets/css/styles.css?v=20261211c">
 <link rel="canonical" href="https://bercea.app/es/">
 <link rel="alternate" hreflang="fr" href="https://bercea.app/fr/">
 <link rel="alternate" hreflang="en" href="https://bercea.app/en/">
@@ -156,6 +156,27 @@
           </div>
           <a href="/es/funciones" class="btn btn-ghost">Ver las funciones</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Présentation en vidéo : en largeur, ou en hauteur sur un téléphone -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">En vídeo</span>
+        <h2>Bercea en 26 segundos</h2>
+        <p>Una siesta iniciada con un toque, la semana de un vistazo, una toma anotada a oscuras. Son las pantallas reales de la app, con un bebé inventado.</p>
+      </div>
+      <div class="film film--large">
+        <video controls playsinline preload="none" width="1600" height="900" poster="/assets/video/presentation-es.webp" aria-label="Presentación de Bercea, con música y sin voz: la esfera estima la próxima siesta, una siesta se inicia con un toque, el historial muestra la semana y el modo noche marca las 3:12 en una pantalla casi negra.">
+          <source src="/assets/video/presentation-es.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="film film--haut">
+        <video controls playsinline preload="none" width="720" height="1280" poster="/assets/video/presentation-haut-es.webp" aria-label="Presentación de Bercea, con música y sin voz: la esfera estima la próxima siesta, una siesta se inicia con un toque, el historial muestra la semana y el modo noche marca las 3:12 en una pantalla casi negra.">
+          <source src="/assets/video/presentation-haut-es.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </section>
@@ -318,8 +339,12 @@
             <li>Una carga mental menos</li>
           </ul>
         </div>
-        <div class="showcase-visual illustration">
-          <picture><source type="image/webp" srcset="/assets/img/illustrations/coparent-640.webp 640w, /assets/img/illustrations/coparent.webp 1280w" sizes="(max-width: 572px) calc(100vw - 32px), 540px"><img src="/assets/img/illustrations/coparent.jpg" alt="Dos padres siguen el sueño de su bebé, cada uno en su teléfono, unidos por una luna amable" width="1280" height="801" loading="lazy" decoding="async"></picture>
+        <div class="showcase-visual">
+          <div class="film film--nuit">
+            <video controls playsinline preload="none" width="720" height="1280" poster="/assets/video/nuit-es.webp" aria-label="Película animada, con música y sin voz: a las 3:12, dos padres se escriben para saber cuándo comió el bebé. El biberón anotado en el modo noche aparece en el teléfono del otro progenitor, que puede dormir.">
+              <source src="/assets/video/nuit-es.mp4" type="video/mp4">
+            </video>
+          </div>
         </div>
       </div>
     </div>
@@ -396,6 +421,6 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js?v=20261028"></script>
+<script src="/assets/js/main.js?v=20261211c"></script>
 </body>
 </html>

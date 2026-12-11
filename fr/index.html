@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0f1329">
 <link rel="icon" href="../assets/icons/logo.svg">
 <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/styles.css?v=20261211b">
+<link rel="stylesheet" href="../assets/css/styles.css?v=20261211c">
 <link rel="canonical" href="https://bercea.app/fr/">
 <meta property="og:title" content="Bercea : application gratuite de suivi du sommeil de bébé">
 <meta property="og:description" content="Le bon moment pour coucher bébé, un carnet de santé et la diversification au même endroit. Gratuit, sans compte, sans pub.">
@@ -132,6 +132,27 @@
           </div>
           <a href="fonctionnalites" class="btn btn-ghost">Voir les fonctionnalités</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Présentation en vidéo : en largeur, ou en hauteur sur un téléphone -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">En vidéo</span>
+        <h2>Bercea en 26 secondes</h2>
+        <p>Une sieste lancée d'un geste, la semaine d'un coup d'œil, un repas noté dans le noir. Ce sont les vrais écrans de l'app, avec un bébé inventé.</p>
+      </div>
+      <div class="film film--large">
+        <video controls playsinline preload="none" width="1600" height="900" poster="../assets/video/presentation-fr.webp" aria-label="Présentation de Bercea, en musique et sans voix : le cadran estime la prochaine sieste, une sieste se lance d'un geste, l'historique montre la semaine, et le mode nuit affiche 3 h 12 sur un écran presque noir.">
+          <source src="../assets/video/presentation-fr.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="film film--haut">
+        <video controls playsinline preload="none" width="720" height="1280" poster="../assets/video/presentation-haut-fr.webp" aria-label="Présentation de Bercea, en musique et sans voix : le cadran estime la prochaine sieste, une sieste se lance d'un geste, l'historique montre la semaine, et le mode nuit affiche 3 h 12 sur un écran presque noir.">
+          <source src="../assets/video/presentation-haut-fr.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </section>
@@ -299,8 +320,12 @@
             <li>Une charge mentale en moins</li>
           </ul>
         </div>
-        <div class="showcase-visual illustration">
-          <picture><source type="image/webp" srcset="../assets/img/illustrations/coparent-640.webp 640w, ../assets/img/illustrations/coparent.webp 1280w" sizes="(max-width: 572px) calc(100vw - 32px), 540px"><img src="../assets/img/illustrations/coparent.jpg" alt="Deux parents suivent le sommeil de leur bébé, chacun sur son téléphone, reliés par une lune bienveillante" width="1280" height="801" loading="lazy" decoding="async"></picture>
+        <div class="showcase-visual">
+          <div class="film film--nuit">
+            <video controls playsinline preload="none" width="720" height="1280" poster="../assets/video/nuit-fr.webp" aria-label="Film animé, en musique et sans voix : à 3 h 12, deux parents s'écrivent pour savoir quand bébé a mangé. Le biberon noté dans le mode nuit apparaît sur le téléphone de l'autre parent, qui peut dormir.">
+              <source src="../assets/video/nuit-fr.mp4" type="video/mp4">
+            </video>
+          </div>
         </div>
       </div>
     </div>
@@ -392,6 +417,6 @@
   </div>
 </footer>
 
-<script src="../assets/js/main.js?v=20261028"></script>
+<script src="../assets/js/main.js?v=20261211c"></script>
 </body>
 </html>

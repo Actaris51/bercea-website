@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0f1329">
 <link rel="icon" href="/assets/icons/logo.svg">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/styles.css?v=20261211b">
+<link rel="stylesheet" href="/assets/css/styles.css?v=20261211c">
 <link rel="canonical" href="https://bercea.app/de/">
 <link rel="alternate" hreflang="fr" href="https://bercea.app/fr/">
 <link rel="alternate" hreflang="en" href="https://bercea.app/en/">
@@ -155,6 +155,27 @@
           </div>
           <a href="/de/funktionen" class="btn btn-ghost">Funktionen ansehen</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Présentation en vidéo : en largeur, ou en hauteur sur un téléphone -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Im Video</span>
+        <h2>Bercea in 26 Sekunden</h2>
+        <p>Ein Nickerchen mit einem Tipp gestartet, die Woche auf einen Blick, eine Mahlzeit im Dunkeln erfasst. Das sind die echten Bildschirme der App, mit einem erfundenen Baby.</p>
+      </div>
+      <div class="film film--large">
+        <video controls playsinline preload="none" width="1600" height="900" poster="/assets/video/presentation-de.webp" aria-label="Bercea im Überblick, mit Musik und ohne Stimme: Das Zifferblatt schätzt das nächste Nickerchen, ein Tipp startet den Schlaf, der Verlauf zeigt die Woche, und der Nachtmodus zeigt 3:12 Uhr auf einem fast schwarzen Bildschirm.">
+          <source src="/assets/video/presentation-de.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="film film--haut">
+        <video controls playsinline preload="none" width="720" height="1280" poster="/assets/video/presentation-haut-de.webp" aria-label="Bercea im Überblick, mit Musik und ohne Stimme: Das Zifferblatt schätzt das nächste Nickerchen, ein Tipp startet den Schlaf, der Verlauf zeigt die Woche, und der Nachtmodus zeigt 3:12 Uhr auf einem fast schwarzen Bildschirm.">
+          <source src="/assets/video/presentation-haut-de.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </section>
@@ -317,8 +338,12 @@
             <li>Eine Sorge weniger im Kopf</li>
           </ul>
         </div>
-        <div class="showcase-visual illustration">
-          <picture><source type="image/webp" srcset="/assets/img/illustrations/coparent-640.webp 640w, /assets/img/illustrations/coparent.webp 1280w" sizes="(max-width: 572px) calc(100vw - 32px), 540px"><img src="/assets/img/illustrations/coparent.jpg" alt="Zwei Eltern verfolgen den Schlaf ihres Babys, jeder auf seinem Handy, verbunden durch einen sanften Mond" width="1280" height="801" loading="lazy" decoding="async"></picture>
+        <div class="showcase-visual">
+          <div class="film film--nuit">
+            <video controls playsinline preload="none" width="720" height="1280" poster="/assets/video/nuit-de.webp" aria-label="Animationsfilm, mit Musik und ohne Stimme: Um 3:12 Uhr schreiben sich zwei Eltern, um zu wissen, wann das Baby getrunken hat. Das im Nachtmodus erfasste Fläschchen erscheint auf dem Handy des anderen Elternteils, der schlafen darf.">
+              <source src="/assets/video/nuit-de.mp4" type="video/mp4">
+            </video>
+          </div>
         </div>
       </div>
     </div>
@@ -395,6 +420,6 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js?v=20261028"></script>
+<script src="/assets/js/main.js?v=20261211c"></script>
 </body>
 </html>

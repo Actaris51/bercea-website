@@ -212,6 +212,10 @@ p { color: var(--text-dim); }
   transition: all .2s;
   white-space: nowrap;
 }
+/* Un libellé long (allemand, italien) passe à la ligne au lieu de sortir de l’écran. */
+@media (max-width: 480px) {
+  .btn { white-space: normal; justify-content: center; text-align: center; max-width: 100%; }
+}
 .btn-primary {
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
   color: #fff;
@@ -455,7 +459,8 @@ section { padding: clamp(3rem, 6vw, 5rem) 0; }
 }
 .showcase.reverse .showcase-text { order: 2; }
 @media (max-width: 820px) {
-  .showcase, .showcase.reverse { grid-template-columns: 1fr; }
+  /* minmax(0, ...) : sans lui, une image large impose sa largeur à la colonne et la page déborde du téléphone. */
+  .showcase, .showcase.reverse { grid-template-columns: minmax(0, 1fr); }
   .showcase.reverse .showcase-text { order: unset; }
 }
 .showcase-text h2 { margin-bottom: 1rem; }
@@ -891,7 +896,8 @@ textarea { resize: vertical; min-height: 140px; }
 
 /* Co-parent showcase: landscape painted illustration */
 .showcase-visual.illustration img {
-  max-width: 540px;
+  max-width: min(540px, 100%);
+  height: auto;
   border-radius: 24px;
   box-shadow: var(--shadow-lg);
 }
